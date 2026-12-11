@@ -9,6 +9,7 @@ Esta página reúne verificações gerais que ajudam a identificar alterações 
 - Verificar a disponibilidade dos serviços previstos para aquela máquina.
 - Consultar a utilização de CPU, memória e espaço em disco.
 - Conferir se há alertas recentes no monitoramento corporativo.
+- Executar o comando cmd crowdstrike_test_critical
 
 2. Revisão de processos e serviços
 Compare os processos em execução com a linha de base documentada para a função do servidor. Investigue processos sem proprietário conhecido, serviços recém-habilitados ou alterações que não estejam associadas a uma solicitação de mudança.
